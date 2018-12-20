@@ -19,7 +19,7 @@ X-DeepLearning(简称XDL)是面向高维稀疏数据场景（如广告/推荐/�
 * 我们正在寻求合作伙伴，有志于获得XDL企业级支持计划的公司或团队，可以联系xdl-partner@list.alibaba-inc.com，与我们进一步商谈。
 
 # FAQ
-* [常见问题](https://github.com/alibaba/x-deeplearning/wiki/FAQ)
+[常见问题](https://github.com/alibaba/x-deeplearning/wiki/FAQ)
 
 # License
 XDL使用[Apache-2.0](https://github.com/alibaba/x-deeplearning/blob/master/xdl/LICENSE)许可
