@@ -22,8 +22,7 @@ X-DeepLearning正是面向这样的场景设计与优化的工业级深度学习
 
 # XDL引擎内核
 
-* 本节描述如何使用XDL进行DeepCtr(Deep+Embeddings)模型训练，具体请参考：[快速开始](https://github.com/alibaba/x-deeplearning/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
-
+* [快速开始](https://github.com/alibaba/x-deeplearning/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 * [使用指南](https://github.com/alibaba/x-deeplearning/wiki/%E7%94%A8%E6%88%B7%E6%96%87%E6%A1%A3)
 
 # XDL算法解决方案
