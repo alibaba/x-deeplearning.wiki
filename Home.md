@@ -11,7 +11,7 @@ X-DeepLearning(简称XDL)是面向高维稀疏数据场景（如广告/推荐/�
 * [使用指南](https://github.com/alibaba/x-deeplearning/wiki/%E7%94%A8%E6%88%B7%E6%96%87%E6%A1%A3)
 
 ### 2. XDL算法解决方案
-* XDL内置了大量的面向广告/推荐/搜索领域的工业级算法解决方案，详情请见:[算法解决方案](https://github.com/alibaba/x-deeplearning/wiki/XDL%E7%AE%97%E6%B3%95%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+* [快速开始](https://github.com/alibaba/x-deeplearning/wiki/XDL%E7%AE%97%E6%B3%95%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 
 # 联系我们
 * 欢迎通过[issue](https://github.com/alibaba/x-deeplearning/issues)和邮件组(xdl-opensource@list.alibaba-inc.com
