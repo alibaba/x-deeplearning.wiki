@@ -11,16 +11,18 @@
 * 高效的结构化压缩训练。针对互联网样本的数据特点，提出了结构化压缩训练模式。在多个场景下，相比传统的平铺样本训练模式，样本存储空间、样本IO效率、训练绝对计算量等方面都大幅下降，训练效率可以最大可提升10倍以上
 * 内置阿里妈妈广告推荐场景优秀的[算法解决方案](https://github.com/alibaba/x-deeplearning/blob/master/xdl-algorithm-solution)
 
-# 编译安装
+# XDL引擎内核
+
+## 1. 编译安装
 * XDL提供docker镜像和源码编译两种方式进行安装，具体请参考[编译安装](https://github.com/alibaba/x-deeplearning/wiki/%E7%BC%96%E8%AF%91%E5%AE%89%E8%A3%85)
 
-# 集群部署
+## 2. 集群部署
 * XDL提供了基于yarn+docker的分布式调度工具，完成集群部署后即可提交XDL分布式训练任务，具体请参考[集群部署](https://github.com/alibaba/x-deeplearning/wiki/%E9%9B%86%E7%BE%A4%E9%83%A8%E7%BD%B2)
 
-# 快速开始
+## 3. 快速开始
 * 本节描述如何使用XDL进行DeepCtr(Deep+Embeddings)模型训练，具体请参考[快速开始](https://github.com/alibaba/x-deeplearning/wiki/%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B)
 
-# 用户指南
+## 4. 用户指南
 * 数据准备
   * [样本格式](https://github.com/alibaba/x-deeplearning/wiki/%E7%94%A8%E6%88%B7%E6%96%87%E6%A1%A3#sample_format)
   * [读取数据](https://github.com/alibaba/x-deeplearning/wiki/%E7%94%A8%E6%88%B7%E6%96%87%E6%A1%A3#data_io)
@@ -40,6 +42,14 @@
   * [Estimator](https://github.com/alibaba/x-deeplearning/wiki/%E7%94%A8%E6%88%B7%E6%96%87%E6%A1%A3#estimator)
 * 调试工具
  * [Timeline](https://github.com/alibaba/x-deeplearning/wiki/%E7%94%A8%E6%88%B7%E6%96%87%E6%A1%A3#trace)
+
+# XDL算法解决方案
+
+* 点击率预估领域的最新算法，包括深度兴趣网络[Deep Interest Network, DIN](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/DIN)
+* 用户兴趣演化模型[Deep Interest Evolution Network, DIEN](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/DIEN)
+* 点击率&转化率联合建模的全空间多任务模型[Entire Space Multi-task Model， ESMM](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/ESMM)
+* 匹配召回领域的最新算法——深度树匹配模型[Tree-based Deep Match，TDM](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/TDM)
+* 轻量级通用模型压缩算法[Rocket Training](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/Rocket)
 
 # Contribution
 欢迎对机器学习有兴趣的同仁一起贡献代码，提交Issues或者Pull Requests，请先查阅: [XDL Contribution Guide](https://github.com/alibaba/x-deeplearning/wiki/Contributing)
