@@ -54,12 +54,12 @@ X-DeepLearning正是面向这样的场景设计与优化的工业级深度学习
 
 # XDL算法解决方案
 
-* 点击率预估领域的最新算法，包括深度兴趣网络:[Deep Interest Network, DIN](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/DIN)
-* 用户兴趣演化模型:[Deep Interest Evolution Network, DIEN](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/DIEN)
-* 点击率&转化率联合建模的全空间多任务模型:[Entire Space Multi-task Model， ESMM](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/ESMM)
-* 匹配召回领域的最新算法——深度树匹配模型:[Tree-based Deep Match，TDM](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/TDM)
-* 轻量级通用模型压缩算法:[Rocket Training](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/Rocket)
-* 图像联合训练算法:[CrossMedia](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/CrossMedia)
+* 点击率预估领域的最新算法，包括深度兴趣网络：[Deep Interest Network, DIN](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/DIN)
+* 用户兴趣演化模型：[Deep Interest Evolution Network, DIEN](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/DIEN)
+* 点击率&转化率联合建模的全空间多任务模型：[Entire Space Multi-task Model， ESMM](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/ESMM)
+* 匹配召回领域的最新算法——深度树匹配模型：[Tree-based Deep Match，TDM](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/TDM)
+* 轻量级通用模型压缩算法：[Rocket Training](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/Rocket)
+* 图像联合训练算法：[CrossMedia](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/CrossMedia)
 
 # Contribution
 欢迎对机器学习有兴趣的同仁一起贡献代码，提交Issues或者Pull Requests，请先查阅: [XDL Contribution Guide](https://github.com/alibaba/x-deeplearning/wiki/Contributing)
