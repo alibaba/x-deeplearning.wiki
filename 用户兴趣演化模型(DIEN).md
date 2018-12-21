@@ -1,3 +1,5 @@
+### [代码地址](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/DIEN/)
+
 # Deep Interest Evolution Network for Click-Through Rate Prediction
 
 DIEN (Deep Interest Evolution Network for Click-Through Rate Prediction) 主要用于定向广告排序中的CTR（点击率）预估阶段。在CTR预估模型进入深度时代后，相关的工作层出不穷，如Wide&Deep，PNN，DeepFM。
