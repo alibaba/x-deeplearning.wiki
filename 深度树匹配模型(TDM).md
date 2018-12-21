@@ -14,11 +14,11 @@ Tree-based Deep Match（TDM）是由阿里妈妈精准定向广告算法团队�
 
 - 基本概念
   - [推荐系统](https://en.wikipedia.org/wiki/Recommender_system)：推荐技术提供用户对某个目标（兴趣）的偏好程度预测能力，基于偏好预测排序输出用户喜好的目标（兴趣）集合。
-- [深度学习](https://en.wikipedia.org/wiki/Deep_learning)：基于深度神经网络结构的机器学习算法分支。
-- 数据结构与算法
+  - [深度学习](https://en.wikipedia.org/wiki/Deep_learning)：基于深度神经网络结构的机器学习算法分支。
+  - 数据结构与算法
   - [树](https://en.wikipedia.org/wiki/Tree_)：树是计算机科学中数据结构的经典类型，在数据组织上具有良好的效率。
-- [BeamSearch算法](https://en.wikipedia.org/wiki/Beam_search)：一种启发式的贪心搜索方法。
-- [Kmeans聚类算法](https://en.wikipedia.org/wiki/K-means_clustering)：一种基于向量量化的无监督聚类算法。
+  - [BeamSearch算法](https://en.wikipedia.org/wiki/Beam_search)：一种启发式的贪心搜索方法。
+  - [Kmeans聚类算法](https://en.wikipedia.org/wiki/K-means_clustering)：一种基于向量量化的无监督聚类算法。
 - 语言基础
   - [C++语言](https://en.wikipedia.org/wiki/C++)：通用编程语言。
   - [Python语言](https://en.wikipedia.org/wiki/Python)：通用脚本编程语言。
