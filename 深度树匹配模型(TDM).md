@@ -33,7 +33,7 @@ Tree-based Deep Match（TDM）是由阿里妈妈精准定向广告算法团队�
 
 受限于篇幅以及主旨，以下内容本文不涉及，或请参阅相关文档：
 
-- [XDL训练平台]()的系统组成和使用。
+- [XDL训练平台](https://github.com/alibaba/x-deeplearning/)的系统组成和使用。
 - 公开数据集([UserBehavior](https://tianchi.aliyun.com/datalab/dataSet.html?dataId=649))的下载、使用和授权。
 
 ## TDM适用的范围
