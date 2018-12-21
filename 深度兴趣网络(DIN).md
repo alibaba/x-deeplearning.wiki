@@ -1,4 +1,4 @@
-# Deep Interest Network
+# [Deep Interest Network](https://github.com/alibaba/x-deeplearning/tree/master/xdl-algorithm-solution/DIN/)
 
 # 算法介绍
 ## DIN( Deep Interest Network) 
