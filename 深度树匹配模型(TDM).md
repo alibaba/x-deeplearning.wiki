@@ -121,6 +121,7 @@ sudo docker pull "$DOCKER_PATH"
 # 下列命令启动一个名为tdm-mock的容器，当然这个名字可以自行指定，但不能与本机上已有的容器重名
 sudo docker run -it --net=host --volume $HOME:$HOME -w $HOME `curl -s http://localhost:3476/docker/cli` --name tdm-mock "$DOCKER_PATH"
 # sudo docker exec -ti tdm-mock bash    # 再次进入docker使用该命令，注意tdm-mock应与上述启动容器命令中指定的名字相同
+# 用户需要安装并配置HADOOP
 source /etc/profile    # 设置hadoop，以及将当前路径添加到PATH
 ```
 
@@ -249,6 +250,7 @@ python train.py --run_mode=local --config=config.predict.json
 - 准备任务调度目录
 
 可以直接使用上面单机试验小数据集的工作目录，额外需要做的修改都在下面给出。
+注意docker应安装并配置HADOOP。
 
 ```bash
 WORKPATH='/your/path/work/tdm_mock'
